@@ -112,7 +112,7 @@ def parse_copyright_text_to_license_info(rootfs, installed_pkgs, user_defined_li
     for pkg in installed_pkgs:
         logger.debug(f"Checking copyright for {pkg}")
 
-        copyright_text = installed_pkgs[pkg]["copyright_text"]
+        copyright_text = installed_pkgs[pkg].get("copyright_text")
         if copyright_text:
             licenses = parse_copyright_text(pkg, copyright_text)
             if bool(licenses):
