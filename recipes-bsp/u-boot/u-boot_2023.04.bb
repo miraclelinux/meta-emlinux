@@ -15,7 +15,7 @@ SRC_URI += " \
 
 SRC_URI[sha256sum] = "e31cac91545ff41b71cec5d8c22afd695645cd6e2a442ccdacacd60534069341"
 
-LICENSE = "GPL-2.0-or-later"
+LICENSE = "bzip2-1.0.6 & GPL-2.0 & GPL-2.0+ & LGPL-2.0+ & LGPL-2.1+ & GPL-2.0-or-later WITH eCos-exception-2.0 & BSD-2-Clause & BSD-3-Clause & IBM-pibs & ISC & MIT & OFL-1.1 & X11"
 DEBIAN_BUILD_DEPENDS .= ",\
     libssl-dev, \
     libssl-dev:native"
